@@ -34,6 +34,7 @@ class InteractBase(Interact):
         self.search = Search()
         self.stub = Stub()
         self.prompt = 'scram:$ '
+        # check args for just interact or already have a job
 
     def do_search(self, args: str) -> None:
         """ Switch to 'Search' mode """
